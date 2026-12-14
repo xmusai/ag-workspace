@@ -1,19 +1,22 @@
 #!/usr/bin/env bash
-# Install or update the AgroCheck workspace.
+# Install or update the AG workspace.
 #
-#   curl -fsSL https://raw.githubusercontent.com/xmusai/agrocheck-workspace/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/xmusai/ag-workspace/main/install.sh | bash
 #
-# Run the same command again to update. The workspace goes to ~/AgroCheck/agrocheck-workspace;
-# set AGROCHECK_DIR to choose another folder:
+# Run the same command again to update. The workspace goes to ~/AG/ag-workspace;
+# set AG_DIR to choose another folder:
 #
-#   curl -fsSL https://raw.githubusercontent.com/xmusai/agrocheck-workspace/main/install.sh | AGROCHECK_DIR=~/work/agrocheck bash
+#   curl -fsSL https://raw.githubusercontent.com/xmusai/ag-workspace/main/install.sh | AG_DIR=~/work/ag bash
 #
 # Client and company data (07-Clients, 08-Companies, leads) is never in the repo: it stays on
 # each computer, and updating never touches it.
 set -euo pipefail
 
-REPO="https://github.com/xmusai/agrocheck-workspace.git"
-DIR="${AGROCHECK_DIR:-$HOME/AgroCheck/agrocheck-workspace}"
+REPO="https://github.com/xmusai/ag-workspace.git"
+DIR="${AG_DIR:-${AGROCHECK_DIR:-$HOME/AG/ag-workspace}}"
+# Installs made before the rename to AG live in the old folder: keep updating them there.
+OLD_DIR="$HOME/AgroCheck/agrocheck-workspace"
+if [ -z "${AG_DIR:-}${AGROCHECK_DIR:-}" ] && [ ! -e "$DIR" ] && [ -d "$OLD_DIR/.git" ]; then DIR="$OLD_DIR"; fi
 
 say()  { printf '\033[1;32m==>\033[0m %s\n' "$*"; }
 warn() { printf '\033[1;33m!!\033[0m  %s\n' "$*"; }
@@ -23,9 +26,10 @@ command -v git >/dev/null 2>&1 || fail "git is missing. On a Mac run: xcode-sele
 
 if [ -d "$DIR/.git" ]; then
   say "Updating $DIR"
+  git -C "$DIR" remote set-url origin "$REPO"
   git -C "$DIR" pull --rebase --autostash
 elif [ -e "$DIR" ] && [ -n "$(ls -A "$DIR" 2>/dev/null)" ]; then
-  fail "$DIR exists and is not a git checkout. Move it away, or set AGROCHECK_DIR to another folder."
+  fail "$DIR exists and is not a git checkout. Move it away, or set AG_DIR to another folder."
 else
   say "Installing into $DIR"
   mkdir -p "$(dirname "$DIR")"

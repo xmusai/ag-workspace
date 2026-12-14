@@ -1,11 +1,11 @@
-# Install or update the AgroCheck workspace on Windows.
+# Install or update the AG workspace on Windows.
 #
-#   irm https://raw.githubusercontent.com/xmusai/agrocheck-workspace/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/xmusai/ag-workspace/main/install.ps1 | iex
 #
 # Run it in PowerShell (Start menu > "PowerShell"). Run the same command again to update.
-# The workspace goes to %USERPROFILE%\AgroCheck\agrocheck-workspace; to choose another folder:
+# The workspace goes to %USERPROFILE%\AG\ag-workspace; to choose another folder:
 #
-#   $env:AGROCHECK_DIR = "D:\Work\agrocheck"; irm https://raw.githubusercontent.com/xmusai/agrocheck-workspace/main/install.ps1 | iex
+#   $env:AG_DIR = "D:\Work\ag"; irm https://raw.githubusercontent.com/xmusai/ag-workspace/main/install.ps1 | iex
 #
 # Client and company data (07-Clients, 08-Companies, leads) is never in the repo: it stays on
 # each computer, and updating never touches it. The macOS / Linux version is install.sh.
@@ -13,8 +13,11 @@
 & {
     # No global 'Stop': Windows PowerShell 5.1 would treat git's progress output as an error.
     # Native commands are checked with $LASTEXITCODE instead.
-    $Repo = 'https://github.com/xmusai/agrocheck-workspace.git'
-    $Dir = if ($env:AGROCHECK_DIR) { $env:AGROCHECK_DIR } else { Join-Path $HOME 'AgroCheck\agrocheck-workspace' }
+    $Repo = 'https://github.com/xmusai/ag-workspace.git'
+    $Dir = if ($env:AG_DIR) { $env:AG_DIR } elseif ($env:AGROCHECK_DIR) { $env:AGROCHECK_DIR } else { Join-Path $HOME 'AG\ag-workspace' }
+    # Installs made before the rename to AG live in the old folder: keep updating them there.
+    $OldDir = Join-Path $HOME 'AgroCheck\agrocheck-workspace'
+    if (-not ($env:AG_DIR -or $env:AGROCHECK_DIR) -and -not (Test-Path $Dir) -and (Test-Path (Join-Path $OldDir '.git'))) { $Dir = $OldDir }
 
     function Say($m)  { Write-Host "==> $m" -ForegroundColor Green }
     function Warn($m) { Write-Host "!!  $m" -ForegroundColor Yellow }
@@ -46,10 +49,11 @@
 
     if (Test-Path (Join-Path $Dir '.git')) {
         Say "Updating $Dir"
+        git -C $Dir remote set-url origin $Repo
         git -C $Dir pull --rebase --autostash
         if ($LASTEXITCODE -ne 0) { Fail 'Update failed (see above). Ask Andres for help.' }
     } elseif ((Test-Path $Dir) -and (Get-ChildItem -Force $Dir | Select-Object -First 1)) {
-        Fail "$Dir exists and is not a git checkout. Move it away, or set `$env:AGROCHECK_DIR to another folder."
+        Fail "$Dir exists and is not a git checkout. Move it away, or set `$env:AG_DIR to another folder."
     } else {
         Say "Installing into $Dir"
         New-Item -ItemType Directory -Force -Path (Split-Path $Dir -Parent) -ErrorAction Stop | Out-Null

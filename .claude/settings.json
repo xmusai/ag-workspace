@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "[ -f \"$CLAUDE_PROJECT_DIR/CLAUDE.local.md\" ] || echo 'Onboarding needed: CLAUDE.local.md is missing, so Claude does not yet know who is using this computer. Before anything else, greet the user with \"Welcome to the AgroCheck workspace\" and run the onboarding skill. If their first message asks for something urgent, help with it first and offer onboarding right after.'"
+            "command": "[ -f \"$CLAUDE_PROJECT_DIR/CLAUDE.local.md\" ] || echo 'Onboarding needed: CLAUDE.local.md is missing, so Claude does not yet know who is using this computer. Before anything else, greet the user with \"Welcome to the AG workspace\" and run the onboarding skill. If their first message asks for something urgent, help with it first and offer onboarding right after.'"
           }
         ]
       }

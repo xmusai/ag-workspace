@@ -1,6 +1,6 @@
 ---
 name: onboarding
-description: Welcome a new user of the AgroCheck workspace and build their profile, so Claude knows who it is working with. Use when `CLAUDE.local.md` is missing at the start of a session (the start-up hook says so), when someone says they are new or asks how to start, and when asked to update "my profile" or who I am.
+description: Welcome a new user of the AG workspace and build their profile, so Claude knows who it is working with. Use when `CLAUDE.local.md` is missing at the start of a session (the start-up hook says so), when someone says they are new or asks how to start, and when asked to update "my profile" or who I am.
 ---
 
 # Onboarding
@@ -19,7 +19,7 @@ Find out who is using this computer and how they work, then write it down twice:
 
 ### 1. Welcome
 
-Open with: **"Welcome to the AgroCheck workspace."** Then, in two or three sentences, say what it is: AgroCheck's shared knowledge base, where Claude drafts credit reports, researches companies and keeps the processes, and where a team member always reviews before anything goes out. Ask: **"Who am I talking to?"** (full name).
+Open with: **"Welcome to the AG workspace."** Then, in two or three sentences, say what it is: AgroCheck's shared knowledge base, where Claude drafts credit reports, researches companies and keeps the processes, and where a team member always reviews before anything goes out. Ask: **"Who am I talking to?"** (full name).
 
 **Done when** you have their name. Look it up in `01-Company/team/README.md`:
 

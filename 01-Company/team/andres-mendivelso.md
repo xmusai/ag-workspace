@@ -17,7 +17,7 @@
 
 ## Go to Andres for
 
-- How the AgroCheck workspace, AI skills and automated workflows are set up, and changes to them
+- How the AG workspace, AI skills and automated workflows are set up, and changes to them
 - ⚠️ More to add
 
 **Covered by (when away):** Nobody. Workspace and skill changes wait for Andres.

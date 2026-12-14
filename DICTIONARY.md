@@ -14,6 +14,7 @@ Add a row in alphabetical order: the **term** as we write it, its **meaning** in
 
 | Term | Meaning | See / note |
 |---|---|---|
+| **AG workspace** | The name of this workspace and its GitHub repo (`xmusai/ag-workspace`). Only the workspace is called AG; the company, its services and its reports are always *AgroCheck*. | [README](README.md) |
 | **AGF** | Dutch abbreviation for *aardappelen, groente en fruit*: the fruit & vegetables (fresh produce) sector. About 20% of our clients work in it. | Also written "fresh produce" in English. |
 | **AgroCheck Collections** | The name of our debt collection service. | For collection cases, not for the company as a whole. [Collections](04-Delivery/collections/README.md) |
 | **AI Architect** | Andres Mendivelso's role: designing and building how AgroCheck works with AI, meaning this workspace, its structure, CLAUDE.md, the skills and workflows. | Owner of the workspace and skills. [Team](01-Company/team/README.md#who-handles-what) |

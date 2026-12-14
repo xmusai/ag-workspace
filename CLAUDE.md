@@ -1,4 +1,4 @@
-# CLAUDE.md — AgroCheck workspace
+# CLAUDE.md — AG workspace
 
 The working knowledge base of **AgroCheck**: credit information, KYC reports and international debt collection for the flower, plant and fresh-produce trade. It records the business and is where Claude does AgroCheck work.
 
