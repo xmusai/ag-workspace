@@ -40,7 +40,7 @@ All prices exclude 21% VAT where applicable.
 | ByRival | Direct-debit payments | |
 | Credit report generator | PDF reports in our layout, and the draft-versus-final comparison for reviews | [tools](../04-Delivery/credit-reports/tools/) |
 | Claude (this workspace) | Drafting reports and documents | [ai-skills](ai-skills/README.md) |
-| Markdown to PDF | Dossiers and other files as AgroCheck-styled PDFs | [tools/md_to_pdf.py](tools/md_to_pdf.py) · `python3 06-Operations/tools/md_to_pdf.py <file.md>` |
+| Markdown to PDF | Dossiers and other files as AgroCheck-styled PDFs (Chrome; Edge on Windows) | [tools/md_to_pdf.py](tools/md_to_pdf.py) · `python3 06-Operations/tools/md_to_pdf.py <file.md>` |
 | Index builder | Search indexes for [clients](../07-Clients/README.md) and [companies](../08-Companies/README.md), and the credit report review summary | [tools/build_indexes.py](tools/build_indexes.py) · run after every case; `--check` to check without writing |
 | ⚠️ Paid external databases | Company data for credit reports | To list |
 | ⚠️ Accounting, CRM, newsletter tool | | To list |

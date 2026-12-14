@@ -5,6 +5,9 @@ __pycache__/
 .claude/scheduled_tasks.lock
 .claude/settings.local.json
 
+# Who is using this computer (written by the onboarding skill): personal, never pushed
+CLAUDE.local.md
+
 # Confidential: client, company and prospect data never goes to GitHub (CLAUDE.md rule 7).
 # Only the READMEs and templates of these folders are tracked.
 /07-Clients/*

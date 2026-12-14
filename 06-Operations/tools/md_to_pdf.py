@@ -21,6 +21,13 @@ ASSETS = ROOT / "04-Delivery" / "credit-reports" / "tools" / "assets"
 CHROME_PATHS = [
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
     "google-chrome", "chromium", "chromium-browser",
+    # Windows: Chrome, then Microsoft Edge (also Chromium, installed on every Windows PC)
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    str(Path.home() / "AppData/Local/Google/Chrome/Application/chrome.exe"),
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+    "chrome", "msedge",
 ]
 
 CSS = """
@@ -165,7 +172,7 @@ def find_chrome():
     for c in CHROME_PATHS:
         if Path(c).exists() or shutil.which(c):
             return c
-    sys.exit("Google Chrome not found.")
+    sys.exit("Google Chrome (or Microsoft Edge on Windows) not found.")
 
 
 def main():

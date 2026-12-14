@@ -1,0 +1,6 @@
+# Same line endings on Windows, macOS and Linux, so updates never show false changes
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.pdf binary
+*.png binary
+*.ttf binary

@@ -2,7 +2,11 @@
 
 The working knowledge base of **AgroCheck**: credit information, KYC reports and international debt collection for the flower, plant and fresh-produce trade. It records the business and is where Claude does AgroCheck work.
 
-Read [CONTEXT.md](CONTEXT.md) (the business on one page) and [CURRENT.md](CURRENT.md) (priorities, open questions, recent changes) at the start of every session. [REFERENCES.md](REFERENCES.md) holds shared external links and tools.
+Read [CONTEXT.md](CONTEXT.md) (the business on one page) and [CURRENT.md](CURRENT.md) (priorities, open questions, recent changes) at the start of every session.
+
+**Who you're working with** is in `CLAUDE.local.md`: the person using this computer, their work and how they like to work. It is local and never pushed. Follow it, and write drafts in their name and with their signature. When it is missing, run the `onboarding` skill first.
+
+**Windows:** where a file says `python3`, use the Python command the installer reported (usually `py -3` or `python`). [REFERENCES.md](REFERENCES.md) holds shared external links and tools.
 
 ## Look it up in the dictionary
 

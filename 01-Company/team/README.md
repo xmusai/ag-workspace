@@ -33,9 +33,13 @@ Fill in one owner and one backup per service, so it is always clear who picks up
 
 ## Adding a new team member
 
+The easiest way: install the workspace on their computer and let Claude's onboarding create the profile with them (`claude "/onboarding"`, see the [README](../../README.md#install)). By hand:
+
 1. Create a new file in this folder named `firstname-lastname.md`.
 2. Paste the block below into it and fill it in.
 3. Add a row to [The team](#the-team) table above.
+
+This folder is public on GitHub: keep phone numbers and email addresses out ("Internal: ask the team").
 
 ```markdown
 # Full Name
@@ -44,8 +48,8 @@ Fill in one owner and one backup per service, so it is always clear who picks up
 |---|---|
 | **Role** |  |
 | **At AgroCheck since** |  |
-| **Email** |  |
-| **Phone** |  |
+| **Email** | Internal: ask the team |
+| **Phone** | Internal: ask the team |
 | **Languages** |  |
 | **Working days / hours** |  |
 

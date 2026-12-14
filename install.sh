@@ -51,4 +51,8 @@ fi
 command -v claude >/dev/null 2>&1 \
   || warn "Claude Code is missing: see https://docs.claude.com/en/docs/claude-code"
 
-say "Done. Start working with:  cd \"$DIR\" && claude"
+if [ -f "$DIR/CLAUDE.local.md" ]; then
+  say "Done. Start working with:  cd \"$DIR\" && claude"
+else
+  say "Done. Start Claude and introduce yourself:  cd \"$DIR\" && claude \"/onboarding\""
+fi
