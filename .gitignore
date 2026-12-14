@@ -1,0 +1,24 @@
+# System and tool files
+.DS_Store
+__pycache__/
+*.pyc
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# Confidential: client, company and prospect data never goes to GitHub (CLAUDE.md rule 7).
+# Only the READMEs and templates of these folders are tracked.
+/07-Clients/*
+!/07-Clients/README.md
+!/07-Clients/_template/
+!/07-Clients/_internal/
+/07-Clients/_internal/*
+!/07-Clients/_internal/README.md
+
+/08-Companies/*
+!/08-Companies/README.md
+!/08-Companies/_template/
+
+/03-Sales/leads/*
+!/03-Sales/leads/README.md
+/03-Sales/proposals/*
+!/03-Sales/proposals/README.md

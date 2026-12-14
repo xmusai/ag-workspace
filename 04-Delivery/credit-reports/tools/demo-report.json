@@ -1,0 +1,35 @@
+{
+  "demo": true,
+  "date": "23/11/2026",
+  "customer": "Demo Member B.V.",
+  "report_costs": "In membership",
+  "credit_limit": { "approved": true, "amount": "€25,000" },
+  "company": {
+    "Company name": "Bloemenhandel De Voorbeeld B.V.",
+    "Address": "Voorbeeldweg 12",
+    "Postcode": "1431 XX",
+    "City": "Aalsmeer",
+    "Address 2": "-",
+    "Country": "Netherlands",
+    "Telephone": "0031200000000",
+    "Telephone 2": "-",
+    "Mobile": "0031600000000",
+    "Offices": "1",
+    "Social Media": "LinkedIn",
+    "Website": "www.voorbeeld-bloemen.example (online)",
+    "Email": "info@voorbeeld-bloemen.example",
+    "VAT number": { "value": "NL000000000B01", "status": "VALID" },
+    "Registration number": "KvK 00000000",
+    "Date established": "01-03-2015",
+    "Director": "J. Jansen (CEO)",
+    "Director 2": "P. de Vries (50%)",
+    "Holding": "Voorbeeld Holding B.V.",
+    "Employees": "14"
+  },
+  "annual_figures": [
+    { "Year": "2024", "Revenue": "€4,250,000", "Profit": "€185,000", "Net worth": "€1,120,000", "Working capital": "€460,000" },
+    { "Year": "2023", "Revenue": "€3,900,000", "Profit": "€142,000", "Net worth": "€935,000", "Working capital": "€395,000" }
+  ],
+  "notification": "The registered company activities are: Wholesale of cut flowers and pot plants. Private limited company, company size: small. Annual figures 2023 and 2024 are published and show growing revenue and a healthy net worth. No negative history known. The company is not on the AgroCheck Warning List or the bankruptcy list. Since 2015 the company has been trading from its own premises near the Aalsmeer flower auction; the website is online and shows active trade with customers in Germany, France and the United Kingdom. Ownership has been stable since 2019, when P. de Vries joined as a 50% shareholder. Payment experiences in our database are positive: invoices are generally paid within 30 days.",
+  "advice": "We advise a credit limit of €25,000 on 30-day payment terms. We recommend reviewing this limit again after six months."
+}
